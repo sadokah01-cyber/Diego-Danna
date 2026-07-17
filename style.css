@@ -166,7 +166,7 @@ button{
 .confetti{
   position:fixed;
   top:-20px;
-  font-size:22px;
+  font-size:21px;
   animation: fall linear forwards;
   z-index:2;
 }
