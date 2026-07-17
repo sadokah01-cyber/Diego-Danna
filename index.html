@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cita linda con mi novia 💌</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="float-emoji" style="top:8%; left:6%; animation-delay:0s;">🍦</div>
+<div class="float-emoji" style="top:15%; right:8%; animation-delay:1.2s;">🩷</div>
+<div class="float-emoji" style="bottom:12%; left:10%; animation-delay:2s;">🍔</div>
+<div class="float-emoji" style="bottom:20%; right:12%; animation-delay:0.6s;">✨</div>
+<div class="float-emoji" style="top:45%; left:4%; animation-delay:1.8s;">💙</div>
+
+<div class="card">
+
+  <div id="step1">
+    <div class="eyebrow">Para mi princesa</div>
+    <h1>Danna 🩷</h1>
+    <div class="photo-frame" id="photoFrame">
+  <img src="foto-danna.gif" alt="Foto especial" style="width:100%;height:100%;object-fit:cover;border-radius:50%;">
+</div>
+    <p class="msg">
+      Mi princesa, quiero tener una cita contigo este sábado para comer algo rico juntos 🍦✨<br><br>
+      ¿Quieres salir conmigo?
+    </p>
+    <div class="buttons">
+      <button id="yesBtn" onclick="showOptions()">¡Sí! 🥰</button>
+      <button id="noBtn">No 🥹</button>
+    </div>
+  </div>
+
+  <div id="step2" class="hidden">
+    <div class="eyebrow">¡Sabía que dirías que sí! 🎉</div>
+    <h1>Elige el plan</h1>
+    <p class="msg">¿A cuál de estas dos vamos este sábado?</p>
+    <div class="options">
+      <div class="option-card" onclick="choosePlace('Helados', '🍦')">
+        <span class="emoji">🍦</span>
+        <h3>Heladería</h3>
+        <p>Algo fresco y dulce</p>
+      </div>
+      <div class="option-card" onclick="choosePlace('Hamburguesas', '🍔')">
+        <span class="emoji">🍔</span>
+        <h3>Hamburguesas</h3>
+        <p>Algo rico para cenar</p>
+      </div>
+    </div>
+  </div>
+
+  <div id="step3" class="hidden">
+    <div class="eyebrow">Cita confirmada 🎊</div>
+    <h1>¡Nos vemos! <span id="placeEmoji"></span></h1>
+    <div class="confirm-box">
+      <h2>Detalles de nuestra cita</h2>
+      <div class="detail">📅 <strong>Sábado</strong></div>
+      <div class="detail">🕖 <strong>7:00 PM</strong></div>
+      <div class="detail">📍 <strong id="placeName"></strong></div>
+      <div class="detail">🩷 Guarda ese ratito solo para nosotros, amorcito</div>
+    </div>
+    <p class="msg">Gracias por decir que si mi reina, te amo muchísimo💫</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
